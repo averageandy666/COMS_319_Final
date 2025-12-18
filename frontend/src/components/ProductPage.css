@@ -1,0 +1,278 @@
+.product-page-view-buy {
+    margin-top: 100px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+#product-page-carousel-nav {
+    height: 100%;
+    width: 100px;
+    list-style: none;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+}
+
+.product-page-carousel-nav-button button {
+    width: 75px;
+    border: 1px solid rgb(198, 198, 198);
+    background-color: white;
+    padding: 0;
+    line-height: 0;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.product-page-carousel-nav-button img {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+}
+
+#product-page-carousel-slider {
+    height: 100%;
+    width: 600px;
+    display: flex;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 0;
+    gap: 0;
+}
+
+.product-page-carousel-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.product-page-carousel-slider-item {
+    list-style-type: none;
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+}
+
+.product-page-carousel-slider-item>img {
+    height: 100%;
+    width: 100%;
+}
+
+#product-page-buy-area {
+    margin-left: 40px;
+    height: 100%;
+    width: 600px;
+    font-family: "Montserrat";
+}
+
+.product-page-buy-area-name {
+    font-size: 45px;
+}
+
+.product-page-buy-area-price {
+    font-weight: 200;
+    color: red;
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.product-page-buy-area-pseudo {
+    border-top: 1px solid rgb(199, 199, 199);
+}
+
+.product-page-buy-area-size-text {
+    margin-top: 30px;
+    font-weight: 300;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.product-page-buy-area-size-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product-page-buy-area-size-selector-row {
+    display: flex;
+    gap: 15px;
+}
+
+.product-page-buy-area-size-selector-button {
+    height: 40px;
+    width: 50px;
+    font-size: 16px;
+    background-color: white;
+    color: rgb(110, 110, 110);
+    border: 1px solid rgb(206, 206, 206);
+}
+
+.product-page-buy-area-size-selector-button:hover {
+    cursor: pointer;
+}
+
+.product-page-buy-area-quanitity-text {
+    margin-top: 30px;
+    font-weight: 300;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.product-page-buy-area-select-and-buy {
+    display: flex;
+    height: 45px;
+}
+
+#product-page-buy-area-decrease-button {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    border-left: 1px solid black;
+    border-right: none;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    background-color: white;
+    width: 45px;
+    font-size: 25px;
+    text-align: center;
+}
+
+#product-page-buy-area-decrease-button:hover {
+    cursor: pointer;
+    background-color: rgb(97, 97, 97);
+}
+
+#product-page-buy-area-quantity-field {
+    border-radius: 0;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    border-right: none;
+    border-left: none;
+    width: 60px;
+    text-align: center;
+}
+
+#product-page-buy-area-increase-button {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    border-right: 1px solid black;
+    border-left: none;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    background-color: white;
+    width: 45px;
+    font-size: 25px;
+    text-align: center;
+}
+
+#product-page-buy-area-increase-button:hover {
+    cursor: pointer;
+    background-color: rgb(97, 97, 97);
+}
+
+.product-page-buy-area-add-cart-button {
+    margin-left: 20px;
+    border-radius: 25px;
+    border: none;
+    width: 150px;
+    background-color: rgb(239, 0, 0);
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+}
+
+.product-page-buy-area-add-cart-button:hover {
+    cursor: pointer;
+}
+
+/* .product-page-buy-area-add-wishlist-button {
+    //TODO
+} */
+
+.product-page-buy-area-stock-status {
+    margin-top: 40px;
+}
+
+.product-page-pseudo {
+    border-bottom: 1px solid rgb(199, 199, 199);
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1300px;
+}
+
+#product-page-info {
+    width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    font-family: "Montserrat";
+}
+
+#product-page-product-info-text {
+    font-size: 22px;
+}
+
+#product-page-product-info {
+    padding-left: 20px;
+}
+
+#product-page-product-shipping-text {
+    margin-top: 40px;
+    font-size: 22px;
+}
+
+#product-page-shipping-info {
+    padding-left: 20px;
+}
+
+#product-page-shipping-info>h6 {
+    margin-top: 20px;
+}
+
+.product-page-shipping-return-list {
+  list-style-type: disc !important;
+  padding-left: 40px !important;
+  margin: 15px 0px !important;
+}
+
+.product-page-shipping-return-list>li {
+    margin-top: 10px;
+}
+
+.product-page-carousel-nav-button {
+    flex: 0 0 auto;
+}
+
+
+
+
+.product-page-wishlist-section {
+  margin-top: 1rem;
+}
+
+.product-page-wishlist-button {
+  transition: all 0.2s ease;
+}
+
+.product-page-wishlist-button:hover {
+  transform: translateY(-1px);
+}
+
+.product-page-wishlist-button:active {
+  transform: translateY(0);
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.3); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.3); }
+  70% { transform: scale(1); }
+}
+
+.product-page-wishlist-button.added svg {
+  animation: heartBeat 0.8s ease-in-out;
+}

@@ -1,0 +1,105 @@
+.faq-main-body {
+    margin-top: 120px;
+    justify-items: center;
+}
+
+.faq-title {
+    font-size: 70px;
+    font-weight: 900;
+    width: 80%;
+}
+
+.faq-body-container {
+    width: 80%;
+    display: flex;
+    height: 700px;
+}
+
+.faq-question-marks {
+    height: 500px;
+}
+
+.accordion {
+    width: 100%;
+}
+
+.accordion .accordion-button:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.accordion .accordion-button:not(.collapsed) {
+    background-color: transparent;
+}
+
+
+/* FAQ Custom Accordion Styles */
+.faq-accordion-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-accordion-item {
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.faq-accordion-button {
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+    background: none;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.faq-accordion-button:hover {
+    background-color: #f9f9f9;
+}
+
+.faq-accordion-button.active {
+    background-color: #f5f5f5;
+}
+
+.faq-accordion-icon {
+    font-size: 24px;
+    font-weight: 400;
+    transition: transform 0.3s ease;
+}
+
+.faq-accordion-button.active .faq-accordion-icon {
+    transform: rotate(180deg);
+}
+
+.faq-accordion-content {
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.faq-accordion-body {
+    padding: 0 20px 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.accordion-button,
+.accordion-collapse,
+.accordion-item {
+    all: unset;
+}
+
+.faq-main-body .accordion-button,
+.faq-main-body .accordion-collapse,
+.faq-main-body .accordion-item {
+    all: unset !important;
+}

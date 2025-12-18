@@ -1,0 +1,14 @@
+/* src/App.css */
+
+/* Add optional global layout tweaks */
+main {
+  @apply p-6;
+}
+
+h1, h2, h3 {
+  @apply font-semibold;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800 transition-colors;
+}

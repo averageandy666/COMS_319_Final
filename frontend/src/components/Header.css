@@ -1,0 +1,141 @@
+.header-nav-bar {
+    transition-property: background-color, color, border-color, opacity;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    background-color: transparent;
+    display: flex;
+    position: fixed;
+    top: 0;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 70px;
+    z-index: 999;
+}
+
+.header-left {
+    height: 100%;
+    width: 25%;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+
+.header-left-logo {
+    height: 100%;
+}
+
+.header-left-name {
+    font-family: "Dancing Script";
+    font-size: 28px;
+}
+
+.header-mid {
+    height: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+}
+
+.header-mid-nav-button {
+    height: 100%;
+    padding: 20px;
+    align-content: center;
+    text-decoration: none;
+    color: black;
+    border-bottom: 1.5px solid transparent;
+    transition: border-bottom 0.3s ease, color 0.3s ease;
+}
+
+.header-mid-nav-button:hover {
+    cursor: pointer;
+    border-bottom: 1.5px solid currentColor;
+}
+
+.header-right {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 100%;
+    width: 25%;
+    margin-left: auto;
+}
+
+.header-sign-up {
+    text-decoration: none;
+    color: rgb(117, 117, 117);
+    align-content: center;
+}
+
+.header-sign-up:hover {
+    color: black;
+    cursor: pointer;
+}
+
+.header-sign-up-alt {
+    text-decoration: none;
+    color: rgb(165, 165, 165);
+    align-content: center;
+}
+
+.header-sign-up-alt:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.header-log-in {
+    margin-left: 20px;
+    margin-right: 40px;
+    text-decoration: none;
+    color: rgb(117, 117, 117);
+    align-content: center;
+}
+
+.header-log-in:hover {
+    color: black;
+    cursor: pointer;
+}
+
+.header-log-in-alt {
+    margin-left: 20px;
+    margin-right: 15px;
+    text-decoration: none;
+    color: rgb(165, 165, 165);
+    align-content: center;
+}
+
+.header-log-in-alt:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.header-left-basket-link {
+    text-decoration: none;
+    color: rgb(124, 222, 255);
+    display: flex;
+    align-items: center;
+    height: 100%;
+    border-bottom: 1.5px solid transparent;
+    padding: 0 10px;
+    transition: border-bottom 0.3s ease;
+}
+
+.header-left-basket-link:hover {
+    border-bottom: 1.5px solid black;
+}
+
+.header-left-basket-icon {
+    margin-right: 3px;
+    height: 24px;
+    width: auto;
+    cursor: pointer;
+}
+
+.header-account-icon {
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-color: white;
+    cursor: pointer;
+    margin-right: 30px;
+}

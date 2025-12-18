@@ -1,0 +1,134 @@
+{
+    "mens": [
+        {
+            "name": "V Class Movement Jammer",
+            "main_img": "/assets/images/v_class_movement_jammer_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "v_class_movement_jammer.json",
+            "price": 55
+        },
+        {
+            "name": "Endurance Max Splice Jammer",
+            "main_img": "/assets/images/endurance_max_splice_jammer_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "endurance_max_splice_jammer.json",
+            "price": 40
+        },
+        {
+            "name": "Club Training Painted Briefs",
+            "main_img": "/assets/images/club_training_painted_brief_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "club_training_painted_briefs.json",
+            "price": 35
+        },
+        {
+            "name": "V Class Movement Speedo",
+            "main_img": "/assets/images/v_class_movement_speedo_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "v_class_movement_speedo.json",
+            "price": 45
+        },
+        {
+            "name": "LZR Pure Intent Fastskin 2.0",
+            "main_img": "/assets/images/lzr_pure_intent_fastskin_2.0_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "lzr_pure_intent_fastskin_2.json",
+            "price": 200
+        },
+        {
+            "name": "Poly Mesh Drag Suit",
+            "main_img": "/assets/images/poly_mesh_training_suit_main.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "poly_mesh_drag_suit.json",
+            "price": 30
+        }
+    ],
+    "womens": [
+        {
+            "name": "Speedo Club Flyback 2.0",
+            "main_img": "/assets/images/club_flyback_2.0_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "club_flyback_2.0.json",
+            "price": 60
+        },
+        {
+            "name": "Speedo Club Powerback",
+            "main_img": "/assets/images/club_powerback_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "club_powerback.json",
+            "price": 55
+        },
+        {
+            "name": "Speedo Club Tie Back",
+            "main_img": "/assets/images/club_tie_back_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "club_tie_back.json",
+            "price": 65
+        },
+        {
+            "name": "Speedo Club Web Back",
+            "main_img": "/assets/images/club_web_back_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "club_web_back.json",
+            "price": 60
+        },
+        {
+            "name": "Speedo Solid V Back",
+            "main_img": "/assets/images/solid_v_back_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "solid_v_back.json",
+            "price": 60
+        },
+        {
+            "name": "Speedo V Class Performance Back",
+            "main_img": "/assets/images/v_class_perf_back_1.jpg",
+            "alt": "Alt text",
+            "link_to_json_file": "v_class_perf_back.json",
+            "price": 70
+        }
+    ],
+    "gear": [
+        {
+            "name": "Black Kickboard",
+            "main_img": "/assets/images/black_kickboard_main.jpg",
+            "alt": "Black Kickboard",
+            "link_to_json_file": "black_kickboard.json",
+            "price": 15
+        },
+        {
+            "name": "Speedo Bloom Kickboard",
+            "main_img": "/assets/images/speedo_bloom_kickboard_main.jpg",
+            "alt": "Speedo Bloom Kickboard",
+            "link_to_json_file": "speedo_bloom_kickboard.json",
+            "price": 15
+        },
+        {
+            "name": "Finger Paddle Green",
+            "main_img": "/assets/images/finger_paddle_green_main.jpg",
+            "alt": "Finger Paddle Green",
+            "link_to_json_file": "finger_paddle_green.json",
+            "price": 22
+        },
+        {
+            "name": "Black Pull Buoy",
+            "main_img": "/assets/images/black_pullbuoy_main.jpg",
+            "alt": "Black Pull Buoy",
+            "link_to_json_file": "black_pull_buoy.json",
+            "price": 12
+        },
+        {
+            "name": "Black Cap",
+            "main_img": "/assets/images/black_cap_main.jpg",
+            "alt": "Black Cap",
+            "link_to_json_file": "black_cap.json",
+            "price": 20
+        },
+        {
+            "name": "Snorkle",
+            "main_img": "/assets/images/snorkle_main.jpg",
+            "alt": "Snorkle",
+            "link_to_json_file": "snorkle.json",
+            "price": 30
+        }
+    ]
+}

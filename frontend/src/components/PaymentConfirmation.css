@@ -1,0 +1,36 @@
+.space-y-4 {
+    margin-top: 30px;
+}
+
+.payment-confirmation-cvv-doe {
+    display: flex;
+}
+
+.payment-confirmation-cvv {
+    width: 40%;
+}
+
+.payment-confirmation-doe {
+    margin-left: auto;
+    width: 45%;
+}
+
+.payment-confirmation-pseudo {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid black;
+}
+
+.payment-confirmation-totals {
+    display: flex;
+    font-size: large;
+}
+
+.payment-confirmation-totals-left {
+    font-weight: bold;
+}
+
+.payment-confirmation-totals-right {
+    margin-left: auto;
+}
+
